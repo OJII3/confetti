@@ -8,4 +8,4 @@ license = "MIT"
 [dependencies]
 gtk4 = { version = "0.9", features = ["v4_12"] }
 gtk4-layer-shell = "0.4"
-rand = "0.8"
+rand = "0.9"
